@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.0.2
+
+- Eigenes Integrations-Icon unter `brand/` (`icon.png`, `icon@2x.png`), ab Home Assistant 2026.3 lokal angezeigt. Motiv: Material Design Icon „weather-snowy-rainy“ (Apache 2.0) auf blauem Grund.
+- Keine Änderung an Daten, Sensoren oder Entitätskennungen.
+
 ## 1.0.1
 
 - Importfehler bei der Einrichtung unter Home Assistant 2026.10 behoben: Beide Sensoren beziehen den Quellenhinweis aus einer gemeinsamen Textkonstante. Es wird keine von Home Assistant umgewandelte `_attr_attribution`-Eigenschaft aus einer anderen Sensorklasse übernommen.
